@@ -1,0 +1,5 @@
+{
+  "name": "Analyseur de Performance Sportive",
+  "description": "Une application pour noter et analyser les résultats des sessions de tests techniques et physiques pour des joueurs de football. Gérez les joueurs, les tests, les sessions et visualisez les performances avec des graphiques dynamiques.",
+  "requestFramePermissions": []
+}
